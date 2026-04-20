@@ -1,4 +1,4 @@
-# SDD — 中日地鐵旅遊助手 (MetroLine)
+# SDD — 中日地鐵旅遊助手 (TransitPal)
 
 > Software Design Document
 > 版本：v1.0 (MVP)
@@ -571,7 +571,7 @@ jobs:
 ## 12. 目錄結構（最終）
 
 ```
-metro-line/
+transit-pal/                     # GitHub repo 名稱
 ├── app/                         # Next.js App Router
 ├── components/                  # React 元件
 ├── lib/
