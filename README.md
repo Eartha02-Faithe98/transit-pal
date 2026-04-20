@@ -111,6 +111,8 @@ UI/UX 規範見 [design-system/MASTER.md](./design-system/MASTER.md)，包含：
 | `KV_REST_API_TOKEN`   | Vercel KV token                      |
 | `NEXT_PUBLIC_APP_URL` | 公開基底 URL（SEO / QR Code 分享）   |
 
+**完整的 API key 取得步驟、安全保管、審核卡住的處理方式**請見 [docs/api-keys-setup.md](./docs/api-keys-setup.md)。
+
 ## 貢獻與開發規範
 
 - 使用 **Conventional Commits**（`feat:` / `fix:` / `chore:` / `docs:` ...）
