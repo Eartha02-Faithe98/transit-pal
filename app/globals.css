@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 98%;
+    --foreground: 222 20% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 20% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 20% 12%;
+
+    --primary: 222 47% 20%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 15% 94%;
+    --secondary-foreground: 222 20% 20%;
+
+    --muted: 220 15% 96%;
+    --muted-foreground: 220 10% 42%;
+
+    --accent: 200 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 35 95% 48%;
+    --warning-foreground: 30 45% 15%;
+
+    --critical: 10 85% 52%;
+    --critical-foreground: 0 0% 100%;
+
+    --success: 152 55% 38%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 220 13% 88%;
+    --input: 220 13% 88%;
+    --ring: 200 85% 45%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 222 25% 9%;
+    --foreground: 210 20% 92%;
+
+    --card: 222 22% 12%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 222 22% 14%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 210 40% 88%;
+    --primary-foreground: 222 47% 12%;
+
+    --secondary: 222 18% 18%;
+    --secondary-foreground: 210 20% 92%;
+
+    --muted: 222 18% 16%;
+    --muted-foreground: 220 10% 65%;
+
+    --accent: 200 85% 55%;
+    --accent-foreground: 222 47% 10%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 35 95% 58%;
+    --warning-foreground: 30 45% 10%;
+
+    --critical: 10 85% 60%;
+    --critical-foreground: 0 0% 100%;
+
+    --success: 152 55% 50%;
+    --success-foreground: 222 47% 10%;
+
+    --border: 222 18% 22%;
+    --input: 222 18% 22%;
+    --ring: 200 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  /* Tabular numerics for times and fares — no digit jitter on countdowns */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
